@@ -1,6 +1,6 @@
 # Shorts report
 
-Updated 2026-12-27 12:10 UTC. Public numbers only. **x** = views compared with that channel's usual video.
+Updated 2026-12-27 12:12 UTC. Public numbers only. **x** = views compared with that channel's usual video.
 
 ## Dingus_builds
 
@@ -8,12 +8,12 @@ Usual video: **1,249 views**
 
 | Video | Views | x | Views/hour | Likes per 100 | Title score | What to do |
 |---|--:|--:|--:|--:|--:|---|
-| [It's 3 AM And YOU Are Calling You 📞😱](https://www.youtube.com/watch?v=MsPDEsOPoII) | 1,167 | 0.9 | 163 | 1.0 | 84 | too early, wait |
-| [Every Time He LIES, Something ATTACKS Him 🤥💡](https://www.youtube.com/watch?v=Q49rJ5WExEk) | 1,069 | 0.9 | 72 | 2.0 | 76 | too early, wait |
+| [It's 3 AM And YOU Are Calling You 📞😱](https://www.youtube.com/watch?v=MsPDEsOPoII) | 1,181 | 0.9 | 164 | 1.0 | 84 | too early, wait |
+| [Every Time He LIES, Something ATTACKS Him 🤥💡](https://www.youtube.com/watch?v=Q49rJ5WExEk) | 1,069 | 0.9 | 71 | 2.0 | 76 | too early, wait |
 | [What If You NEVER Slept? 😵‍💫⏰](https://www.youtube.com/watch?v=-snkP3fMUGM) | 1,142 | 0.9 | 76 | 1.4 | 86 | too early, wait |
 | [Why The WRONG Key Won't Open Your Door 🔑🚪](https://www.youtube.com/watch?v=qAza0DhQgKU) | 1,192 | 1.0 | 78 | 0.3 | 86 | too early, wait |
 | [NEVER Open Locker #117 😨🐻](https://www.youtube.com/watch?v=f_Qgk7N9E4I) | 1,166 | 0.9 | 61 | 0.6 | 76 | too early, wait |
-| [NEVER Take A Bite In A Monkey's Restaurant 🐒🍔](https://www.youtube.com/watch?v=XjKV-WlXuPE) | 722 | 0.6 | 25 | 1.7 | 76 | normal |
+| [NEVER Take A Bite In A Monkey's Restaurant 🐒🍔](https://www.youtube.com/watch?v=XjKV-WlXuPE) | 729 | 0.6 | 25 | 1.6 | 76 | normal |
 | [What If Skipping A Song SKIPPED Your LIFE? ⏭️😱](https://www.youtube.com/watch?v=E9RCaFNAA40) | 1,230 | 1.0 | 42 | 0.7 | 78 | normal |
 | [It Only Moves When It's QUIET 🤫🚪 (you decide)](https://www.youtube.com/watch?v=2lYgcXAjoHQ) | 1,343 | 1.1 | 44 | 1.8 | 86 | normal |
 | [What If The LAST WORD You Say Came TRUE? 🦆💥](https://www.youtube.com/watch?v=Ho135MjRjWs) | 1,453 | 1.2 | 44 | 0.8 | 80 | normal |
