@@ -1,0 +1,6 @@
+# kind  channel id                 name        (me = full table, watch = only its breakout videos)
+me     UCgkU5G3qY_DFcAReGm0VbRA   Dingus_builds
+watch  UCvz84_Q0BbvZThy75mbd-Dg   Zack D. Films
+watch  UCIOfoptCwOUiE-hnjrhl21Q   Liam Carpenter
+watch  UCbKWv2x9t6u8yZoB3KcPtnw   Alan Becker
+watch  UCnZx--LpG2spgmlxOcC-DRA   Daniel Thrasher
