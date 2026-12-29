@@ -1,6 +1,6 @@
 # Shorts report
 
-Updated 2026-12-29 05:08 UTC. Public numbers only. **x** = views compared with that channel's usual video.
+Updated 2026-12-29 07:35 UTC. Public numbers only. **x** = views compared with that channel's usual video.
 
 ## Breaking out on other channels
 
@@ -8,9 +8,7 @@ Use the idea behind these, never the video itself.
 
 | x | Channel | Video | Views |
 |--:|---|---|--:|
-| 2.4 | Alan Becker | [Creeper Clan - Animation vs. Minecraft Shorts Ep 40](https://www.youtube.com/watch?v=FcQlQAs5EDM) | 34.1M |
-| 2.2 | Alan Becker | [The Far Lands - Animation vs. Minecraft Shorts Ep 38](https://www.youtube.com/watch?v=q_zX1UdJVcM) | 32.4M |
-| 1.9 | Alan Becker | [The Machine - Animator vs. Animation 13](https://www.youtube.com/watch?v=l6WeJ9JqDfU) | 28.1M |
-| 1.8 | Alan Becker | [The Dark Age - Animator vs. Animation 14](https://www.youtube.com/watch?v=QCZjNqtnGmM) | 26.8M |
-
-**Words that keep showing up:** animation (4), minecraft (2), animator (2)
+| 9.8 | Daniel Thrasher | [When you get inspiration from a stranger](https://www.youtube.com/watch?v=m4i7ou5CXmA) | 3.3M |
+| 2.2 | Daniel Thrasher | [extremely dangerous text](https://www.youtube.com/watch?v=XeDd5-iJVhc) | 745.1K |
+| 2.0 | Daniel Thrasher | [You Stole From Me](https://www.youtube.com/watch?v=xqUJq5DVhb0) | 678.0K |
+| 1.5 | Daniel Thrasher | [autodidacts be like](https://www.youtube.com/watch?v=YZgnHagACBc) | 501.5K |
