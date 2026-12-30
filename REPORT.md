@@ -1,28 +1,28 @@
 # Shorts report
 
-Updated 2026-12-30 19:04 UTC. Public numbers only. **x** = views compared with that channel's usual video.
+Updated 2026-12-30 21:53 UTC. Public numbers only. **x** = views compared with that channel's usual video.
 
 ## Dingus_builds
 
-Usual video: **948 views**
+Usual video: **2 views**
 
 | Video | Views | x | Views/hour | Likes per 100 | Title score | What to do |
 |---|--:|--:|--:|--:|--:|---|
-| [Every Planet Fits Between Us & the Moon 🪐](https://www.youtube.com/watch?v=0XZhxIFPAN8) | 0 | 0.0 | 0 | 0.0 | 74 | too early, wait |
-| [Cats Only Want the Box 📦](https://www.youtube.com/watch?v=wK0jv-rq6sE) | 0 | 0.0 | 0 | 0.0 | 74 | too early, wait |
-| [In My Town, NEVER Lick The Big Spoon 🥄](https://www.youtube.com/watch?v=wc-KdfSY4bg) | 317 | 0.3 | 9 | 0.3 | 80 | too early, wait |
-| [In My Town, You Must Compliment The STAIRS 😳](https://www.youtube.com/watch?v=zu-EYyvlMzI) | 575 | 0.6 | 2 | 0.7 | 82 | too early, wait |
-| [Sit In A Box And You Own A TANK 📦💥](https://www.youtube.com/watch?v=II79bBBwHlA) | 965 | 1.0 | 0 | 0.8 | 78 | too early, wait |
-| [In My Town, You Have To FEED Your Shadow 😨](https://www.youtube.com/watch?v=FksjtsSx4ok) | 916 | 1.0 | 0 | 0.7 | 82 | too early, wait |
-| [What If You Jumped Through Earth? 🌍](https://www.youtube.com/watch?v=7occPbxyvgg) | 1,052 | 1.1 | -1 | 1.1 | 84 | too early, wait |
-| [1% Battery vs 30% Battery 🔋](https://www.youtube.com/watch?v=LQ7hrEpM1L8) | 1,214 | 1.3 | -1 | 0.7 | 72 | too early, wait |
-| [When Your Earbuds Broadcast Your THOUGHTS 🎧😳](https://www.youtube.com/watch?v=Qd1zzz7oOtM) | 1,184 | 1.2 | -1 | 1.4 | 86 | too early, wait |
-| [Why Claw Machines Let You Almost Win 🧸](https://www.youtube.com/watch?v=bD7OFa-VdeE) | 1,096 | 1.2 | -0 | 1.1 | 84 | too early, wait |
-| [You're So Broke You Got EVICTED From Your Dream 😴💸 #2](https://www.youtube.com/watch?v=2C2JhGZFqyg) | 199 | 0.2 | 5 | 0.5 | 66 | too early, wait |
-| [You're So Broke Your Piggy Bank ROBBED You 🐷🔨 #1](https://www.youtube.com/watch?v=fa2WyrLQ730) | 948 | 1.0 | 0 | 0.9 | 66 | too early, wait |
-| [You're So Caffeinated You LAPPED Yourself 🏃⚡ #2](https://www.youtube.com/watch?v=VANRZcZ7cQc) | 399 | 0.4 | 0 | 0.8 | 66 | too early, wait |
-| [You're So Caffeinated The Whole World FROZE 🥶⚡ #1](https://www.youtube.com/watch?v=-bPGEGZx-CM) | 1,077 | 1.1 | -2 | 1.1 | 66 | too early, wait |
-| [Your Toilet Uses ZERO Electricity 🚽🤯](https://www.youtube.com/watch?v=5vlOOXIsczU) | 1,166 | 1.2 | -4 | 0.5 | 78 | too early, wait |
+| [I Made $9 Million Before Breakfast 💰 (Then Mom Walked In)](https://www.youtube.com/watch?v=a2b3iR6VER8) | 1 | 0.5 | 1 | 0.0 | 60 | too early, wait |
+| [What Happens If You Swallow Gum? 🫧](https://www.youtube.com/watch?v=SMh25-jMrck) | 1 | 0.5 | 1 | 0.0 | 84 | too early, wait |
+| [The House That Turns On At 3 AM 😨 Part 1](https://www.youtube.com/watch?v=EFbF3RtNc2Q) | 1 | 0.5 | 1 | 0.0 | 72 | too early, wait |
+| [Somebody Was In His ROOM 😰 Part 2](https://www.youtube.com/watch?v=T49bHdG1Yqs) | 2 | 1.0 | 2 | 0.0 | 78 | too early, wait |
+| [3 Weather Rules In My Town 🌧️](https://www.youtube.com/watch?v=Tdov2nUCayQ) | 0 | 0.0 | 0 | 0.0 | 72 | too early, wait |
+| [3 School Rules In My Town 🏫](https://www.youtube.com/watch?v=jGLMmvOJxlc) | 2 | 1.0 | 2 | 0.0 | 72 | too early, wait |
+| [The WiFi Went Down For 4 Minutes 📶😱](https://www.youtube.com/watch?v=rVxOCq6Mp20) | 1 | 0.5 | 1 | 0.0 | 68 | too early, wait |
+| [Grandma Started A Cooking Show 👵🔥](https://www.youtube.com/watch?v=f-IJKaAxj2g) | 1 | 0.5 | 1 | 0.0 | 62 | too early, wait |
+| [My Bathtub Is Now A SUBMARINE 🛁](https://www.youtube.com/watch?v=0eo8H0YEruk) | 4 | 2.0 | 4 | 0.0 | 72 | too early, wait |
+| [Cardboard ROCKET With Soda Engines 🚀](https://www.youtube.com/watch?v=KCVZaK47FQg) | 8 | 4.0 | 8 | 0.0 | 72 | too early, wait |
+| [In My Town, Sneezing Is ILLEGAL After Noon 🤧](https://www.youtube.com/watch?v=Sx3pHT5crN8) | 28 | 14.0 | 28 | 0.0 | 72 | too early, wait |
+| [In My Town, Someone Has To Guard The SUN 🌞](https://www.youtube.com/watch?v=YH3nOTNTYQs) | 105 | 52.5 | 105 | 1.0 | 72 | too early, wait |
+| [Every Planet Fits Between Us & the Moon 🪐](https://www.youtube.com/watch?v=0XZhxIFPAN8) | 60 | 30.0 | 21 | 1.7 | 74 | too early, wait |
+| [Cats Only Want the Box 📦](https://www.youtube.com/watch?v=wK0jv-rq6sE) | 428 | 214.0 | 153 | 1.2 | 74 | too early, wait |
+| [In My Town, NEVER Lick The Big Spoon 🥄](https://www.youtube.com/watch?v=wc-KdfSY4bg) | 328 | 164.0 | 4 | 0.3 | 80 | too early, wait |
 
 ## Breaking out on other channels
 
@@ -32,9 +32,9 @@ Use the idea behind these, never the video itself.
 |--:|---|---|--:|
 | 10.6 | Daniel Thrasher | [When you get inspiration from a stranger](https://www.youtube.com/watch?v=m4i7ou5CXmA) | 3.3M |
 | 4.3 | Liam Carpenter | [Couldn’t even do the register 🇵🇱🧑🏼‍🏫](https://www.youtube.com/watch?v=81lQVn63Zzo) | 4.8M |
-| 4.2 | Zack D. Films | [Why He Cheered For Every Graduate ☺️](https://www.youtube.com/watch?v=nP2vdlUkT1g) | 8.1M |
-| 2.7 | Daniel Thrasher | [average millennial](https://www.youtube.com/watch?v=a5iMMnTmHf4) | 845.2K |
-| 2.4 | Daniel Thrasher | [extremely dangerous text](https://www.youtube.com/watch?v=XeDd5-iJVhc) | 752.9K |
+| 4.1 | Zack D. Films | [Why He Cheered For Every Graduate ☺️](https://www.youtube.com/watch?v=nP2vdlUkT1g) | 8.3M |
+| 2.7 | Daniel Thrasher | [average millennial](https://www.youtube.com/watch?v=a5iMMnTmHf4) | 845.3K |
+| 2.4 | Daniel Thrasher | [extremely dangerous text](https://www.youtube.com/watch?v=XeDd5-iJVhc) | 753.9K |
 | 2.4 | Liam Carpenter | [The difference was crazy 🇵🇱🇩🇪📦](https://www.youtube.com/watch?v=uYNIhZhxsyI) | 2.7M |
 | 2.1 | Liam Carpenter | [In Germany we don’t say 🇩🇪🇿🇦](https://www.youtube.com/watch?v=X6oM1fpAfoI) | 2.3M |
 | 2.0 | Alan Becker | [Fingers - An Actual Short](https://www.youtube.com/watch?v=enw89_fCePA) | 19.4M |
@@ -43,7 +43,7 @@ Use the idea behind these, never the video itself.
 | 1.8 | Alan Becker | [Couples Discount - An Actual Short](https://www.youtube.com/watch?v=EaHM8KTeDzo) | 18.0M |
 | 1.8 | Alan Becker | [Flip The Screen - An Actual Short](https://www.youtube.com/watch?v=CIVtD7ftOEM) | 17.6M |
 | 1.8 | Alan Becker | [Day & Night - An Actual Short](https://www.youtube.com/watch?v=24iVz8k3lrs) | 17.4M |
-| 1.7 | Daniel Thrasher | [autodidacts be like](https://www.youtube.com/watch?v=YZgnHagACBc) | 520.0K |
-| 1.6 | Zack D. Films | [Why Pigeons Bob Their Heads 🤔](https://www.youtube.com/watch?v=1ARd_Ap53xc) | 3.2M |
+| 1.7 | Daniel Thrasher | [autodidacts be like](https://www.youtube.com/watch?v=YZgnHagACBc) | 522.2K |
+| 1.6 | Zack D. Films | [Why Pigeons Bob Their Heads 🤔](https://www.youtube.com/watch?v=1ARd_Ap53xc) | 3.3M |
 
 **Words that keep showing up:** actual (6)
